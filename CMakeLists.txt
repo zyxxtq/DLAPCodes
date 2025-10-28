@@ -3,5 +3,17 @@ project(DLAPCodes)
 
 set(CMAKE_CXX_STANDARD 14)
 
-add_executable(DLAPCodes
-        test.cpp)
+include_directories("include")
+
+set(GUROBI_HOME "C:/gurobi1203/win64")
+set(GUROBI_INCLUDE_DIR "${GUROBI_HOME}/include")
+set(GUROBI_LIBRARY "${GUROBI_HOME}/lib")
+
+include_directories(${GUROBI_INCLUDE_DIR})
+link_directories(${GUROBI_LIBRARY})
+
+add_executable(${PROJECT_NAME}
+        "src/main.cpp" include/State.h src/State.cpp include/Problem.h)
+
+target_link_libraries(${PROJECT_NAME} gurobi_c++ gurobi110)
+
