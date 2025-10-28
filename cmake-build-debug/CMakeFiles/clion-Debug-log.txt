@@ -1,0 +1,10 @@
+/usr/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "CodeBlocks - Unix Makefiles" -S /tmp/tmp.J8grhdggLn -B /tmp/tmp.J8grhdggLn/cmake-build-debug
+CMake Error at CMakeLists.txt:20 (add_executable):
+  add_executable cannot create target "DLAPCodes" because another target with
+  the same name already exists.  The existing target is an executable created
+  in source directory "/tmp/tmp.J8grhdggLn".  See documentation for policy
+  CMP0002 for more details.
+
+
+-- Configuring incomplete, errors occurred!
+See also "/tmp/tmp.J8grhdggLn/cmake-build-debug/CMakeFiles/CMakeOutput.log".
