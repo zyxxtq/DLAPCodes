@@ -6,7 +6,7 @@
 			[
 				{
 					"build" : ".",
-					"jsonFile" : "directory-.-Release-d0094a50bb2071803777.json",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.22"
@@ -19,7 +19,7 @@
 					]
 				}
 			],
-			"name" : "Release",
+			"name" : "Debug",
 			"projects" : 
 			[
 				{
@@ -39,7 +39,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "DLAPCodes::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-DLAPCodes-Release-83a07a651faee6d28ee8.json",
+					"jsonFile" : "target-DLAPCodes-Debug-b60494d16b94eee11354.json",
 					"name" : "DLAPCodes",
 					"projectIndex" : 0
 				}
@@ -49,7 +49,7 @@
 	"kind" : "codemodel",
 	"paths" : 
 	{
-		"build" : "D:/codes/steel making/codes/DLAPCodes/cmake-build-release-mingw",
+		"build" : "D:/codes/steel making/codes/DLAPCodes/cmake-build-debug-mingw",
 		"source" : "D:/codes/steel making/codes/DLAPCodes"
 	},
 	"version" : 

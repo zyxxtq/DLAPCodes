@@ -13,7 +13,7 @@ include_directories(${GUROBI_INCLUDE_DIR})
 link_directories(${GUROBI_LIBRARY})
 
 add_executable(${PROJECT_NAME}
-        "src/main.cpp" include/State.h src/State.cpp include/Problem.h)
+        "src/main.cpp" "src/State.cpp" "src/Problem.cpp" include/LPt.h src/LPt.cpp)
 
 target_link_libraries(${PROJECT_NAME} gurobi_c++ gurobi110)
 

@@ -63,6 +63,20 @@ build CMakeFiles/DLAPCodes.dir/src/State.cpp.obj: CXX_COMPILER__DLAPCodes_Debug 
   OBJECT_DIR = CMakeFiles\DLAPCodes.dir
   OBJECT_FILE_DIR = CMakeFiles\DLAPCodes.dir\src
 
+build CMakeFiles/DLAPCodes.dir/src/Problem.cpp.obj: CXX_COMPILER__DLAPCodes_Debug D$:/codes/steel$ making/codes/DLAPCodes/src/Problem.cpp || cmake_object_order_depends_target_DLAPCodes
+  DEP_FILE = CMakeFiles\DLAPCodes.dir\src\Problem.cpp.obj.d
+  FLAGS = -g -fdiagnostics-color=always -std=gnu++14
+  INCLUDES = -I"D:/codes/steel making/codes/DLAPCodes/include" -IC:/gurobi1203/win64/include
+  OBJECT_DIR = CMakeFiles\DLAPCodes.dir
+  OBJECT_FILE_DIR = CMakeFiles\DLAPCodes.dir\src
+
+build CMakeFiles/DLAPCodes.dir/src/LPt.cpp.obj: CXX_COMPILER__DLAPCodes_Debug D$:/codes/steel$ making/codes/DLAPCodes/src/LPt.cpp || cmake_object_order_depends_target_DLAPCodes
+  DEP_FILE = CMakeFiles\DLAPCodes.dir\src\LPt.cpp.obj.d
+  FLAGS = -g -fdiagnostics-color=always -std=gnu++14
+  INCLUDES = -I"D:/codes/steel making/codes/DLAPCodes/include" -IC:/gurobi1203/win64/include
+  OBJECT_DIR = CMakeFiles\DLAPCodes.dir
+  OBJECT_FILE_DIR = CMakeFiles\DLAPCodes.dir\src
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target DLAPCodes
@@ -71,7 +85,7 @@ build CMakeFiles/DLAPCodes.dir/src/State.cpp.obj: CXX_COMPILER__DLAPCodes_Debug 
 #############################################
 # Link the executable DLAPCodes.exe
 
-build DLAPCodes.exe: CXX_EXECUTABLE_LINKER__DLAPCodes_Debug CMakeFiles/DLAPCodes.dir/src/main.cpp.obj CMakeFiles/DLAPCodes.dir/src/State.cpp.obj
+build DLAPCodes.exe: CXX_EXECUTABLE_LINKER__DLAPCodes_Debug CMakeFiles/DLAPCodes.dir/src/main.cpp.obj CMakeFiles/DLAPCodes.dir/src/State.cpp.obj CMakeFiles/DLAPCodes.dir/src/Problem.cpp.obj CMakeFiles/DLAPCodes.dir/src/LPt.cpp.obj
   FLAGS = -g
   LINK_LIBRARIES = -lgurobi_c++  -lgurobi110  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   LINK_PATH = -LC:/gurobi1203/win64/lib

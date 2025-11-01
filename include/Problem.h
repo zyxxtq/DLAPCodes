@@ -2,7 +2,15 @@
 #define DLAPCODES_PROBLEM_H
 
 #include <vector>
+#include <string>
 
+enum M_TYPE
+{
+    B=1,    //BOF
+    R=2,    //RH
+    L=3,    //LF
+    C=4     //CC
+};
 
 class ChargeData
 {
@@ -19,23 +27,25 @@ public:
     std::vector<int> cs;    //indices of charges
     double sTime;           //shortest operation time
     double lTime;           //longest operation time
-    MachineData(const std::vector<int>& cs_, double sTime_, double lTime_) :cs(cs_), sTime(sTime_), lTime(lTime_) {};
+    M_TYPE mType;
+    MachineData(const std::vector<int>& cs_, double sTime_, double lTime_, M_TYPE mType_)
+    :cs(cs_), sTime(sTime_), lTime(lTime_), mType(mType_) {};
 };
 
 class Data
 {
 public:
-    std::vector<ChargeData> charges;
-    std::vector<MachineData> machines;
+    static std::vector<ChargeData> charges;
+    static std::vector<MachineData> machines;
 
-    int K;          //number of ladles free to use
-    int KSum;       //total number of ladles
+    static int K;          //number of ladles free to use
+    static int KSum;       //total number of ladles
 
-    double sTrans;  //shortest transfer time
-    double fTrans;  //longest transfer time
+    static double sTrans;  //shortest transfer time
+    static double lTrans;  //longest transfer time
 
-    Data() {};
-    void ReadData();
+private:
+    static void ReadData(std::string fileName);
 
 };
 

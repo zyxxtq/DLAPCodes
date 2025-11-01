@@ -69,7 +69,6 @@ public:
     State();
 private:
     void ReadData();
-
 };
 
 #endif //DLAPCODES_STATE_H
